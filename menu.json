@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Drip Coffee",
+    "category": "Coffee",
+    "price": "3.00",
+    "large": "3.50"
+  },
+  {
+    "name": "Americano",
+    "category": "Coffee",
+    "price": "3.75",
+    "large": "4.50"
+  },
+  {
+    "name": "Cold Brew",
+    "category": "Coffee",
+    "price": "4.25",
+    "large": "4.75"
+  },
+  {
+    "name": "Cortado",
+    "category": "Coffee",
+    "price": "4.25",
+    "large": ""
+  },
+  {
+    "name": "Cappuccino",
+    "category": "Coffee",
+    "price": "4.75",
+    "large": "5.25"
+  },
+  {
+    "name": "Latte",
+    "category": "Coffee",
+    "price": "4.75",
+    "large": "5.25"
+  },
+  {
+    "name": "Mocha",
+    "category": "Coffee",
+    "price": "5.00",
+    "large": "5.50"
+  },
+  {
+    "name": "Caramel Macchiato",
+    "category": "Coffee",
+    "price": "5.50",
+    "large": "6.00"
+  },
+  {
+    "name": "Butter Croissant",
+    "category": "Bakery",
+    "price": "3.25",
+    "large": ""
+  },
+  {
+    "name": "Blueberry Muffin",
+    "category": "Bakery",
+    "price": "3.00",
+    "large": ""
+  },
+  {
+    "name": "Breakfast Sandwich",
+    "category": "Food",
+    "price": "6.50",
+    "large": ""
+  }
+]
